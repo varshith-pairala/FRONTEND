@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MassScale — Creative Weight Converter</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Decorative Floating Orbs -->
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <main class="container">
+    <div class="glass-card">
+      <header class="card-header">
+        <h1>MassScale</h1>
+        <p>Interactive Weight Converter</p>
+      </header>
+
+      <!-- Creative Visual Balance Scale -->
+      <div class="scale-visual">
+        <div class="scale-beam" id="scaleBeam">
+          <div class="pan left-pan">
+            <span id="leftLabel">KG</span>
+          </div>
+          <div class="pan right-pan">
+            <span id="rightLabel">LBS</span>
+          </div>
+        </div>
+        <div class="scale-fulcrum"></div>
+        <div class="scale-base"></div>
+      </div>
+
+      <!-- Conversion Inputs -->
+      <div class="converter-box">
+        <div class="input-group">
+          <label for="primaryInput" id="primaryUnitLabel">Kilograms (kg)</label>
+          <div class="input-wrapper">
+            <input type="number" id="primaryInput" placeholder="0.00" min="0" step="any">
+            <span class="unit-badge" id="primaryBadge">KG</span>
+          </div>
+        </div>
+
+        <button class="swap-btn" id="swapBtn" title="Swap Units">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2.5" fill="none">
+            <path d="M7 16V4M7 4L3 8M7 4L11 8M17 8V20M17 20L21 16M17 20L13 16"/>
+          </svg>
+        </button>
+
+        <div class="input-group">
+          <label for="secondaryInput" id="secondaryUnitLabel">Pounds (lbs)</label>
+          <div class="input-wrapper">
+            <input type="number" id="secondaryInput" placeholder="0.00" min="0" step="any">
+            <span class="unit-badge" id="secondaryBadge">LBS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Presets -->
+      <div class="presets">
+        <span>Quick Try:</span>
+        <button class="preset-pill" data-val="1">1</button>
+        <button class="preset-pill" data-val="5">5</button>
+        <button class="preset-pill" data-val="50">50</button>
+        <button class="preset-pill" data-val="100">100</button>
+      </div>
+
+      <!-- Result Banner & Copy -->
+      <div class="result-footer">
+        <p id="formulaText">1 kg = 2.20462 lbs</p>
+        <button id="copyBtn" class="copy-btn">Copy Result</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+    <script src="script.js"></script>
+</body>
+</html>

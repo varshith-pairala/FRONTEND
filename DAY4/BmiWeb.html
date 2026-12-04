@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Colorful Age-Smart BMI Calculator</title>
+  <link rel="stylesheet" href="style1.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <main class="container">
+    <div class="bmi-card">
+      <!-- Colorful Rainbow Strip at Top -->
+      <div class="rainbow-bar"></div>
+
+      <header class="card-header">
+        <span class="header-pill">Age-Smart Health Tool</span>
+        <h1>Colorful BMI Checker</h1>
+        <p>Enter your age, weight &amp; height for instant visual results</p>
+      </header>
+
+      <!-- Input Section -->
+      <form id="bmi-form" class="input-section">
+        <div class="input-row">
+          <div class="input-group age-box">
+            <label for="age">🎂 Age (Years)</label>
+            <input type="number" id="age" placeholder="e.g. 25" min="2" max="120" required />
+          </div>
+
+          <div class="input-group weight-box">
+            <label for="weight">⚖️ Weight (kg)</label>
+            <input type="number" id="weight" placeholder="e.g. 68" step="0.1" min="1" required />
+          </div>
+        </div>
+
+        <div class="input-group height-box">
+          <label for="height">📏 Height (cm)</label>
+          <input type="number" id="height" placeholder="e.g. 170" step="0.1" min="30" required />
+        </div>
+
+        <button type="submit" class="calc-btn">✨ Check My BMI Now</button>
+      </form>
+
+      <!-- Result Section -->
+      <section id="result-section" class="result-section hidden">
+        
+        <!-- Age Group Pill -->
+        <div class="age-status-wrap">
+          <span id="age-group-badge" class="age-group-badge">Adult (20–64 yrs)</span>
+        </div>
+
+        <!-- Big Clear Visual Picture -->
+        <div id="visual-image" class="visual-box"></div>
+
+        <!-- BMI Number & Category -->
+        <div class="score-box">
+          <span class="bmi-label">Your BMI Score</span>
+          <h2 id="bmi-value">0.0</h2>
+          <span id="bmi-category" class="category-badge">Normal Weight</span>
+          <p id="healthy-range-text" class="healthy-range-text"></p>
+        </div>
+
+        <!-- Colorful Visual Meter -->
+        <div class="meter-container">
+          <div class="meter-bar">
+            <div class="meter-zone zone-under"></div>
+            <div class="meter-zone zone-normal"></div>
+            <div class="meter-zone zone-over"></div>
+            <div class="meter-zone zone-obese"></div>
+            <div id="meter-pointer" class="meter-pointer"></div>
+          </div>
+          <div class="meter-labels">
+            <span>Thin</span>
+            <span>Healthy</span>
+            <span>Heavy</span>
+            <span>Obese</span>
+          </div>
+        </div>
+
+        <!-- Age & BMI Specific Suggestions -->
+        <div id="suggestions-box" class="suggestions-box">
+          <h3>💡 Personal Health Suggestions</h3>
+          <ul id="suggestion-list"></ul>
+        </div>
+
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>wa</title>
+
+    <style>
+        body {
+            background-color: #DDF3ED;
+            font-family: Arial, sans-serif;
+            color: #52775B;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 680px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 38px;
+            font-weight: normal;
+            margin-bottom: 40px;
+        }
+
+        label {
+            display: block;
+            font-size: 18px;
+            margin-bottom: 10px;
+            margin-top: 25px;
+        }
+
+        .required {
+            color: red;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 17px;
+            box-sizing: border-box;
+            border: 1px solid #668C72;
+            border-radius: 4px;
+            background-color: #F5FAF8;
+            font-size: 16px;
+            color: #52775B;
+        }
+
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+
+        .row {
+            display: flex;
+            gap: 20px;
+        }
+
+        .row input {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .address-row input:first-child {
+            flex: 1.5;
+        }
+
+        .address-row input:nth-child(2) {
+            flex: 1;
+        }
+
+        .address-row input:nth-child(3) {
+            flex: 1;
+        }
+
+        .radio-group {
+            margin-top: 20px;
+        }
+
+        .radio-group label {
+            margin-top: 15px;
+            display: block;
+        }
+
+        .radio-group input {
+            width: auto;
+            margin-right: 10px;
+        }
+
+        .buttons {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        button {
+            padding: 13px 30px;
+            border: none;
+            border-radius: 5px;
+            background-color: #52775B;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        button[type="reset"] {
+            background-color: #777;
+        }
+
+        @media (max-width: 500px) {
+            .row {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>WANT A NEW FAMILY MEMBER?</h1>
+
+    <form>
+
+        <label>
+            Name of the dog you want to adopt<span class="required">*</span>
+        </label>
+        <input type="text" required>
+
+        <label>Adopter's Name<span class="required">*</span></label>
+        <div class="row">
+            <input type="text" placeholder="First" required>
+            <input type="text" placeholder="Last" required>
+        </div>
+
+        <label>Co-Adopter's Name<span class="required">*</span></label>
+        <div class="row">
+            <input type="text" placeholder="First" required>
+            <input type="text" placeholder="Last" required>
+        </div>
+
+        <label>Address<span class="required">*</span></label>
+        <input type="text" placeholder="Street Address" required>
+
+        <div class="row" style="margin-top: 15px;">
+            <input type="text" placeholder="City" required>
+            <input type="text" placeholder="State" required>
+            <input type="text" placeholder="Postal / Zip Code" required>
+        </div>
+
+        <label>Adopter's Email<span class="required">*</span></label>
+        <input type="email" required>
+
+        <label>Co-Adopter's Email<span class="required">*</span></label>
+        <input type="email" required>
+
+        <small>If you are a single adopter, type your email in both boxes.</small>
+
+        <label>Phone Number<span class="required">*</span></label>
+        <input type="tel" placeholder="## ### ####" required>
+
+        <label>Phone Type<span class="required">*</span></label>
+
+        <div class="radio-group">
+            <label><input type="radio" name="phone" required> Cell</label>
+            <label><input type="radio" name="phone"> Home</label>
+            <label><input type="radio" name="phone"> Work</label>
+        </div>
+
+        <label>
+            Names and ages of all permanent residents
+            of your home (adults/children)
+        </label>
+        <textarea></textarea>
+
+        <label>
+            Do you currently have any pets?<span class="required">*</span>
+        </label>
+
+        <div class="radio-group">
+            <label><input type="radio" name="pets" required> Yes</label>
+            <label><input type="radio" name="pets"> No</label>
+        </div>
+
+        <label>If you currently have pets, please list them below.</label>
+        <textarea></textarea>
+
+        <label>Why do you want to adopt this dog?</label>
+        <textarea></textarea>
+
+        <label>Where will the dog stay?</label>
+        <select>
+            <option value="">Select an option</option>
+            <option>Inside the house</option>
+            <option>Outside the house</option>
+            <option>Both inside and outside</option>
+        </select>
+
+        <label>Do you agree to take full responsibility?</label>
+        <div class="radio-group">
+            <label><input type="radio" name="agree"> Yes</label>
+            <label><input type="radio" name="agree"> No</label>
+        </div>
+
+        <div class="buttons">
+            <button type="submit">Submit Application</button>
+            <button type="reset">Reset</button>
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>
