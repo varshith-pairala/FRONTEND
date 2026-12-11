@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Registration</title>
+</head>
+<body>
+
+    <h2>Available Courses</h2>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>S.No</th>
+            <th>Course Name</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td><a href="#" onclick="registerCourse('Java Full Stack')">Java Full Stack</a></td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td><a href="#" onclick="registerCourse('Python for Data Science')">Python for Data Science</a></td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td><a href="#" onclick="registerCourse('Web Development (HTML, CSS, JS)')">Web Development (HTML, CSS, JS)</a></td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td><a href="#" onclick="registerCourse('MySQL Database')">MySQL Database</a></td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td><a href="#" onclick="registerCourse('Power BI & Tableau')">Power BI & Tableau</a></td>
+        </tr>
+    </table>
+
+    <script>
+        function registerCourse(courseName) {
+            alert("You are registered for " + courseName + "!");
+        }
+    </script>
+
+</body>
+</html>
