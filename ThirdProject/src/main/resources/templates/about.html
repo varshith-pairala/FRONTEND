@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>About Us</h1>
+    <p>This is the about page.</p>
+    <h1>Student Information</h1>
+    <p th:text="${student.name}"></p>
+    <p th:text="${student.email}"></p>
+    <p th:text="${student.phone}"></p>
+
+    <h2>Student Details using selection expression</h2>
+    <div th:object="${student}">
+         <p th:text="*{name}"></p>
+    <p th:text="*{email}"></p>
+    <p th:text="*{phone}"></p>
+    </div>
+    <h1>Example of message property</h1>
+    <h4 th:text="#(project.name)"></h4>"
+</body>
+</html>
